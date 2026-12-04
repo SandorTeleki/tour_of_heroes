@@ -1008,6 +1008,7 @@ export const HEROES: Hero[] = [
   // { id: 1017, name: 'Void Sun', superpower: 'Dark light in the eternal darkness' age: 83},
   // { id: 1018, name: 'Brown Warranty', superpower: 'Gurantees to turn anything into chocolate with a single touch' age: 49},
   // { id: 1019, name: 'Mediator', superpower: 'Can mediate any arguement once a day' age: 34},
+  // { id: 1020, name: 'Party Stomach', superpower: 'Can eat endless amount of food as long as at an event' age: 47},
 
 ];
 
