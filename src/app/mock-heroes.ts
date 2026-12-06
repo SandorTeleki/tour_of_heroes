@@ -1010,6 +1010,7 @@ export const HEROES: Hero[] = [
   // { id: 1019, name: 'Mediator', superpower: 'Can mediate any arguement once a day' age: 34},
   // { id: 1020, name: 'Party Stomach', superpower: 'Can eat endless amount of food as long as at an event' age: 47},
   // { id: 1021, name: 'Liquid Break', superpower: 'Can only dismantle things by liquifying them' age: 57},
+  // { id: 1022, name: 'Banana Gun', superpower: 'Can use any curved fruit as a firearm' age: 19},
 
 ];
 
