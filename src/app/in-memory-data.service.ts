@@ -1019,6 +1019,7 @@ export class InMemoryDataService implements InMemoryDbService {
       // { id: 1020, name: 'Party Stomach', superpower: 'Can eat endless amount of food as long as at an event' age: 47},
       // { id: 1021, name: 'Liquid Break', superpower: 'Can only dismantle things by liquifying them' age: 57},
       // { id: 1022, name: 'Banana Gun', superpower: 'Can use any curved fruit as a firearm' age: 19},
+      // { id: 1023, name: 'Middle Road', superpower: 'Always forces a compromise solution' age: 23},
 
     ];
     return {heroes};
