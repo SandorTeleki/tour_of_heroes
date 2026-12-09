@@ -1013,6 +1013,7 @@ export const HEROES: Hero[] = [
   // { id: 1022, name: 'Banana Gun', superpower: 'Can use any curved fruit as a firearm' age: 19},
   // { id: 1023, name: 'Middle Road', superpower: 'Always forces a compromise solution' age: 23},
   // { id: 1024, name: 'Zino Casino', superpower: 'Undefeatable as long as they are in a casino' age: 31},
+  // { id: 1025, name: 'Flamable Opera', superpower: 'Can turn any social situation into a disaster' age: 38},
 
 ];
 
