@@ -1015,6 +1015,7 @@ export const HEROES: Hero[] = [
   // { id: 1024, name: 'Zino Casino', superpower: 'Undefeatable as long as they are in a casino' age: 31},
   // { id: 1025, name: 'Flamable Opera', superpower: 'Can turn any social situation into a disaster' age: 38},
   // { id: 1026, name: 'Fly Pinch', superpower: 'Can pinch anything as long as it is flying' age: 42},
+  // { id: 1027 name: 'Mighty Click', superpower: 'By clicking on things they can steal its power for a while' age: 53},
 
 ];
 
