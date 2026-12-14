@@ -1025,6 +1025,7 @@ export class InMemoryDataService implements InMemoryDbService {
       // { id: 1026, name: 'Fly Pinch', superpower: 'Can pinch anything as long as it is flying' age: 42},
       // { id: 1027, name: 'Mighty Click', superpower: 'By clicking on things they can steal its power for a while' age: 53},
       // { id: 1028, name: 'Deep Song', superpower: 'Puts enemies to sleep through song' age: 49},
+      // { id: 1029, name: 'Silent Drill', superpower: 'Can drill through anything as long as they remain silent' age: 47},
 
     ];
     return {heroes};
