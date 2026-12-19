@@ -1030,6 +1030,7 @@ export class InMemoryDataService implements InMemoryDbService {
       // { id: 1031, name: 'Sip Zip', superpower: 'Zips anything potable' age: 23},
       // { id: 1032, name: 'Hear Sear', superpower: 'Anything they hear they can cook' age: 45},
       // { id: 1033, name: 'Card Orca', superpower: 'Better than all card sharks combined' age: 54},
+      // { id: 1034, name: 'Brick Flip', superpower: 'Can resolve any dispute by flipping a brick' age: 39},
 
     ];
     return {heroes};
