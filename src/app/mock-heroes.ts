@@ -1026,6 +1026,7 @@ export const HEROES: Hero[] = [
   // { id: 1035, name: 'Hard Coded', superpower: 'Can change hard coded facts of reality' age: 76},
   // { id: 1036, name: 'Springy Noodle', superpower: 'Undefeatable noodle arms' age: 55},
   // { id: 1037, name: 'Solid Feather', superpower: 'Inhibits flying abilities in others' age: 48},
+  // { id: 1038, name: 'Sleep Dodger', superpower: 'Gets stronger the more sleep is skipped' age: 38},
 
 ];
 
