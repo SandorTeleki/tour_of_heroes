@@ -1029,6 +1029,7 @@ export const HEROES: Hero[] = [
   // { id: 1038, name: 'Sleep Dodger', superpower: 'Gets stronger the more sleep is skipped' age: 38},
   // { id: 1039, name: 'Rain Deer', superpower: 'Makes it rain deer' age: 52},
   // { id: 1040, name: 'Rayne Dir', superpower: 'Only defeats enemies directly' age: 46},
+  // { id: 1041, name: 'Prrreeeeep Beeeeep', superpower: 'Produces incomprehensibly annoying sounds' age: 10},
 
 ];
 
