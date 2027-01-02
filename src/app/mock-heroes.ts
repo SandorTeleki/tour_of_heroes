@@ -1036,6 +1036,7 @@ export const HEROES: Hero[] = [
   // { id: 1045, name: 'Rich Brick', superpower: 'Another rich superhero' age: 26},
   // { id: 1046, name: 'Historical Glitch', superpower: 'Being outside of categorization' age: 0},
   // { id: 1047, name: 'Temporal Shift', superpower: 'Exists in the liminal spaces of lost time' age: 100},
+  // { id: 1048, name: 'Knee Crosser', superpower: 'Gets stronger the more their body twists and turns' age: 34},
 
 ];
 
